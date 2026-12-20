@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Aprovação de posts da Clinica Fise — semana de 21/12 a 27/12/2026">
+<link rel="icon" href="data:,">
+<title>Aprovação Clinica Fise — 21/12/2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:#fff7f4; --card:#ffffff; --text:#221418; --muted:#7a6870; --line:#f0ddd6;
+  --pink:#e91e7f; --orange:#ff7a1a; --grad:linear-gradient(100deg,#e91e7f 0%,#f43f5e 45%,#ff7a1a 100%);
+  --green:#16a34a; --green-bg:#dcfce7; --red:#dc2626; --red-bg:#fee2e2;
+  --chip-bg:#fff0f6; --chip-text:#c2185b; --stories-bg:#fff8f1; --stories-line:#ffd9bd;
+  --bar-bg:rgba(255,255,255,.96); --shadow:0 6px 24px rgba(160,40,80,.10);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#171114;--card:#241a1f;--text:#fdf2f5;--muted:#c4a8b2;--line:#3d2a32;
+  --chip-bg:#3d1a2b;--chip-text:#f9a8c9;--stories-bg:#2e2118;--stories-line:#5a3d24;
+  --green-bg:#123524;--red-bg:#3d1717;--bar-bg:rgba(28,19,23,.97);--shadow:0 6px 24px rgba(0,0,0,.35)}
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  background:var(--bg);color:var(--text);-webkit-text-size-adjust:100%;
+  padding-bottom:calc(150px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+button{font:inherit;cursor:pointer;min-height:44px}
+img{display:block}
+header{background:var(--grad);color:#fff;padding:14px 16px 12px}
+.wrap{max-width:760px;margin:0 auto}
+.eyebrow{font-family:Sora,sans-serif;font-size:11px;letter-spacing:.14em;font-weight:800}
+.period{margin-top:2px;font-size:13px;font-weight:600;color:rgba(255,255,255,.92)}
+.client{display:flex;align-items:center;gap:10px;margin-top:10px}
+.avatar-ring{width:46px;height:46px;border-radius:50%;padding:3px;background:rgba(255,255,255,.9);flex:0 0 auto}
+.avatar-ring img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.client h1{font-family:Sora,sans-serif;font-size:20px;line-height:1.12}
+.handle{color:rgba(255,255,255,.92);margin-top:1px;font-size:13px;font-weight:600}
+.instructions{margin-top:10px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  border-radius:12px;padding:8px 10px;font-size:12.5px;line-height:1.4}
+.toggle{display:flex;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px;
+  margin:10px auto 0;max-width:340px;box-shadow:var(--shadow)}
+.toggle button{flex:1;border:0;background:transparent;padding:8px;border-radius:999px;min-height:38px;
+  font-size:14px;font-weight:800;color:var(--muted)}
+.toggle button.active{background:var(--grad);color:#fff}
+main{max-width:760px;margin:0 auto;padding:18px 12px 8px}
+.section-label{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:6px 4px 10px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;background:var(--card);padding:3px;
+  border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.tile{position:relative;aspect-ratio:4/5;border:0;padding:0;background:#e8dcd8;overflow:hidden;min-height:0}
+.tile img{width:100%;height:100%;object-fit:cover}
+.tile .badge{position:absolute;left:6px;bottom:6px;background:rgba(0,0,0,.78);color:#fff;
+  font-size:11px;font-weight:700;padding:4px 7px;border-radius:999px;max-width:calc(100% - 12px)}
+.tile .badge.new{background:var(--grad)}
+.tile .status{position:absolute;top:6px;right:6px;width:28px;height:28px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;color:#fff;font-weight:900;font-size:16px;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+.status.approved{background:var(--green)} .status.rejected{background:var(--red)}
+.tile .kind{position:absolute;top:6px;left:6px;background:rgba(0,0,0,.6);color:#fff;font-size:10px;
+  font-weight:800;letter-spacing:.05em;padding:4px 6px;border-radius:6px}
+.separator{margin:24px 0 10px;background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:13px 15px;font-weight:800;font-size:15.5px}
+.separator small{display:block;font-weight:500;color:var(--muted);margin-top:3px;font-size:13.5px;line-height:1.45}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;
+  margin-bottom:22px;box-shadow:var(--shadow)}
+.card-head{padding:13px 16px 9px}
+.seal{display:inline-block;margin-left:8px;font-size:11px;font-weight:900;letter-spacing:.05em;padding:5px 9px;border-radius:999px;color:#fff;vertical-align:middle}
+.seal.approved{background:var(--green)} .seal.rejected{background:var(--red)}
+.chip{display:inline-block;background:var(--chip-bg);color:var(--chip-text);font-size:11px;
+  font-weight:900;letter-spacing:.07em;padding:5px 9px;border-radius:999px}
+.card h2{font-family:Sora,sans-serif;font-size:19px;margin-top:7px}
+.date{color:var(--muted);font-size:14px;margin-top:3px}
+.date::first-letter{text-transform:uppercase}
+.carousel-wrap{position:relative;background:#111;display:flex;justify-content:center}
+.carousel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  width:min(100%,37vh);max-width:440px}
+.carousel::-webkit-scrollbar{display:none}
+.carousel img{width:100%;flex:0 0 100%;aspect-ratio:4/5;max-height:47vh;object-fit:cover;scroll-snap-align:start}
+@media(min-width:640px){.carousel{width:min(100%,440px)}.carousel img{max-height:560px}}
+.car-btn{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;
+  border:0;background:rgba(0,0,0,.55);color:#fff;font-size:24px;line-height:1;z-index:2}
+.car-btn.prev{left:10px}.car-btn.next{right:10px}
+.car-count{position:absolute;top:10px;right:12px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;
+  font-weight:700;padding:4px 9px;border-radius:999px;z-index:2}
+.dots{display:flex;justify-content:center;gap:6px;padding:10px 0 2px}
+.dots span{width:7px;height:7px;border-radius:50%;background:var(--line)}
+.dots span.on{background:var(--pink)}
+.hint{text-align:center;color:var(--muted);font-size:13px;padding:6px 12px 0}
+.stories{margin:12px 16px 14px;background:var(--stories-bg);border:1px solid var(--stories-line);
+  border-radius:14px;padding:12px;display:flex;gap:12px;align-items:center}
+.stories button{border:0;padding:0;background:none;flex:0 0 auto;min-height:0}
+.stories img{width:50px;height:84px;object-fit:cover;border-radius:10px}
+.stories b{font-size:15px}
+.stories p{color:var(--muted);font-size:13.5px;line-height:1.45;margin-top:3px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:13px 16px 6px}
+.actions button{border:2px solid transparent;border-radius:14px;padding:14px 10px;font-size:17px;
+  font-weight:900;background:var(--bg);color:var(--text)}
+.actions .approve{border-color:#86efac;color:#15803d}
+.actions .reject{border-color:#fca5a5;color:#b91c1c}
+@media (prefers-color-scheme:dark){.actions .approve{color:#4ade80}.actions .reject{color:#f87171}}
+.actions .approve.selected{background:var(--green);border-color:var(--green);color:#fff}
+.actions .reject.selected{background:var(--red);border-color:var(--red);color:#fff}
+.comment{display:none;padding:8px 16px 14px}
+.comment.show{display:block}
+.comment label{font-size:14px;font-weight:700;display:block;margin-bottom:8px}
+.comment textarea{width:100%;min-height:84px;border:1px solid var(--line);border-radius:12px;
+  padding:12px;font:inherit;resize:vertical;background:var(--card);color:var(--text)}
+.answered{margin:8px 16px 0;border-radius:10px;padding:10px 12px;font-weight:700;font-size:14px;display:none}
+.answered.show{display:block}
+.answered.approved{background:var(--green-bg);color:#166534}
+.answered.rejected{background:var(--red-bg);color:#991b1b}
+@media (prefers-color-scheme:dark){.answered.approved{color:#86efac}.answered.rejected{color:#fca5a5}}
+.save-status{min-height:20px;text-align:center;font-size:13px;font-weight:700;color:var(--muted);padding:2px 16px 10px}
+.save-status.saved{color:var(--green)} .save-status.error{color:var(--red)}
+footer{max-width:760px;margin:6px auto 0;padding:16px;text-align:center;color:var(--muted);font-size:14px;line-height:1.6}
+footer b{color:var(--text)}
+.sendbar{position:fixed;left:0;right:0;bottom:0;background:var(--bar-bg);backdrop-filter:blur(10px);
+  border-top:1px solid var(--line);z-index:20;
+  padding:10px 14px calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.sendbar .inner{max-width:760px;margin:0 auto}
+#counter{text-align:center;font-size:13px;color:var(--muted);margin-bottom:8px;font-weight:700}
+#counter.warn{color:var(--red)}
+#send-status{text-align:center;font-size:13px;font-weight:700;margin-top:8px;line-height:1.45;display:none}
+#send-status.show{display:block}
+#send-status.ok{color:var(--green)}
+#send-status.err{color:var(--red)}
+#send-status.info{color:var(--muted)}
+#send{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;border:0;border-radius:16px;
+  background:#25d366;color:#052e16;padding:13px;font-size:16px;font-weight:900;text-decoration:none;
+  box-shadow:0 6px 20px rgba(37,211,102,.35);min-height:50px;text-align:center}
+#send svg{width:22px;height:22px;flex:0 0 auto}
+#send:disabled{opacity:.75;cursor:default}
+.saved-note{text-align:center;font-size:12px;color:var(--muted);margin-top:8px;line-height:1.4}
+.modal{position:fixed;inset:0;background:rgba(10,4,7,.88);z-index:50;display:none;overflow-y:auto;padding:14px}
+.modal.open{display:block}
+.modal-box{max-width:680px;margin:0 auto;background:var(--card);border-radius:20px;overflow:hidden;position:relative}
+.modal-box .close{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;
+  border:0;background:rgba(0,0,0,.65);color:#fff;font-size:24px;z-index:3;line-height:1}
+.modal-box img.full{width:100%;max-height:78vh;object-fit:contain;background:#111}
+.pub-link{display:block;margin:16px;text-align:center;background:var(--grad);color:#fff;
+  text-decoration:none;padding:15px;border-radius:12px;font-weight:800;min-height:50px}
+.hidden{display:none!important}
+@media(min-width:640px){header{padding:26px 18px 20px}.eyebrow{font-size:13px}.period{font-size:15px;margin-top:5px}.client{gap:14px;margin-top:18px}.avatar-ring{width:70px;height:70px}.client h1{font-size:30px}.handle{font-size:15px}.instructions{margin-top:16px;padding:12px 14px;font-size:14.5px;line-height:1.55}.toggle{margin-top:18px}.toggle button{padding:11px;font-size:16px;min-height:44px}main{padding:22px 16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="eyebrow">PLANEJAMENTO DE CONTEÚDO</div>
+  <div class="period">Semana de 21/12 a 27/12/2026</div>
+  <div class="client">
+    <div class="avatar-ring"><img src="https://lh3.googleusercontent.com/d/1oDiaQlLY1ck99kaAZW4kK_miStPk6xJw=w900" alt="Foto de perfil da Clinica Fise"></div>
+    <div><h1>Clinica Fise</h1><div class="handle">@clinica.fise</div></div>
+  </div>
+  <div class="instructions">Confira os <b>3 posts novos</b> e toque em <b>Aprovar</b> ou <b>Reprovar</b> em cada um. Cada escolha é <b>salva automaticamente</b>. Ao terminar, toque no <b>botão verde</b> abaixo para enviar e avisar a Yzzi no WhatsApp.</div>
+  <div class="toggle" role="tablist" aria-label="Modo de visualização">
+    <button id="tab-grid" type="button" class="active" role="tab" aria-selected="true">Grid</button>
+    <button id="tab-feed" type="button" role="tab" aria-selected="false">Feed</button>
+  </div>
+</div></header>
+
+<main>
+  <section id="view-grid">
+    <div class="section-label">Novos posts para aprovação</div>
+    <div class="grid" id="grid-new"></div>
+    <div class="separator">Já no Instagram — últimos posts publicados
+      <small>Estes posts já estão no perfil e não precisam de aprovação. Eles aparecem aqui para você visualizar como o feed vai ficar.</small>
+    </div>
+    <div class="grid" id="grid-pub"></div>
+  </section>
+  <section id="view-feed" class="hidden">
+    <div class="section-label">Novos posts para aprovação</div>
+    <div id="feed"></div>
+  </section>
+  <footer><b>Yzzi Agência</b><br>Planejamento de conteúdo</footer>
+</main>
+
+<div class="sendbar"><div class="inner">
+  <div id="counter" role="status"></div>
+  <div id="send-status" role="status"></div>
+  <button id="send" type="button">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1Z"/></svg>
+    <span id="send-label">Enviar respostas pelo WhatsApp</span>
+  </button>
+  <div class="saved-note">Escolhas salvas automaticamente. Ao terminar, toque no botão verde para enviar e avisar a Yzzi no WhatsApp.</div>
+</div></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="modal-box" id="modal-box"></div></div>
+
+<script>
+var POSTS=[
+ {id:56,title:"Carrossel 21/12",typeLabel:"CARROSSEL",dateLabel:"segunda-feira, 21/12/2026",short:"21/12",
+  images:["https://lh3.googleusercontent.com/d/1uiaOiKPJ1KacabCz7EXo87VsEAD1861Q=w900","https://lh3.googleusercontent.com/d/1YVN3b0x-GcKby07E3PPpVnfgmoFCDwpb=w900","https://lh3.googleusercontent.com/d/13BlhTZi129_X07s-Ab0e9Yo2EnxNljzE=w900","https://lh3.googleusercontent.com/d/1hCzQM9cMDZbr6xXy21LA7M7XOxmXKrX1=w900"],stories:"https://lh3.googleusercontent.com/d/1n50g_Mul9FFsCsGN0Cxcf1gR6yiQa0kM=w900"},
+ {id:57,title:"FEED 23/12",typeLabel:"IMAGEM",dateLabel:"quarta-feira, 23/12/2026",short:"23/12",
+  images:["https://lh3.googleusercontent.com/d/1N9_emcg5O5eqFihiIXE3tprqn163NQD2=w900"],stories:"https://lh3.googleusercontent.com/d/11xW49sWndI-1gcw4Mk0nfGGp9A7oMpTW=w900"},
+ {id:59,title:"FEED 25/12",typeLabel:"IMAGEM",dateLabel:"sexta-feira, 25/12/2026",short:"25/12",
+  images:["https://lh3.googleusercontent.com/d/1lCuIDItkKrkoxnhWNogiRNn8gO8j17kb=w900"],stories:"https://lh3.googleusercontent.com/d/1hh2ODa2rIewmC5Zz5XXxgvl1hzfEu3UQ=w900"}
+];
+var PUBLISHED=[
+ {type:"imagem",dateLabel:"18/12/2026",permalink:"https://www.instagram.com/p/DhGj7wyBAx1/",image:"https://lh3.googleusercontent.com/d/1XKJ4JvQ0r9nRP4RDE6q21yZivOcCHDso=w900"},
+ {type:"imagem",dateLabel:"18/12/2026",permalink:"https://www.instagram.com/p/DhFj0fjx9n0/",image:"https://lh3.googleusercontent.com/d/1PImIMyrjK4-tszolwicKiiBRRFbZ3F4B=w900"},
+ {type:"imagem",dateLabel:"14/12/2026",permalink:"https://www.instagram.com/p/Dg7Zcg8xmKY/",image:"https://lh3.googleusercontent.com/d/1p02YzRTj90572e-AFDHv6e6aJnGm33Ev=w900"},
+ {type:"imagem",dateLabel:"11/12/2026",permalink:"https://www.instagram.com/p/Dg0jY_pzMZL/",image:"https://lh3.googleusercontent.com/d/1CgXNlyXVXfO1jFBh0cRAI8Jzqmtj5cIt=w900"},
+ {type:"imagem",dateLabel:"09/12/2026",permalink:"https://www.instagram.com/p/DgvZ3VETTeP/",image:"https://lh3.googleusercontent.com/d/14BYYP50sZBklcjms2gKSlM-8BMkxx3d5=w900"},
+ {type:"imagem",dateLabel:"03/12/2026",permalink:"https://www.instagram.com/p/Dgf_INCRe2F/",image:"https://lh3.googleusercontent.com/d/1mGD3J5iG0UPLLUkezG0244c5XFVMzDri=w900"},
+ {type:"reels",dateLabel:"02/12/2026",permalink:"https://www.instagram.com/reel/DgdCszPB3f7/",image:"https://lh3.googleusercontent.com/d/1dzRYY_IFTGPH6sJc72MQ_pA6y17BKcV-=w900"},
+ {type:"imagem",dateLabel:"01/12/2026",permalink:"https://www.instagram.com/p/Dga0-TbRaJB/",image:"https://lh3.googleusercontent.com/d/1fWMl1jbODyCk6k4R-SUrGlbdCOSGwW2I=w900"},
+ {type:"carrossel",dateLabel:"30/11/2026",permalink:"https://www.instagram.com/p/DgX_4x7GIPF/",image:"https://lh3.googleusercontent.com/d/1Ir4b9YTFqHclDUVIty0BpPeS5CfC8elg=w900"}
+];
+var STORAGE_KEY="aprovacao-clinica-fise-2026-12-21-respostas-v1";
+function storageGet(key){
+  try{var v=window.localStorage.getItem(key);if(v)return v;}catch(e){}
+  try{var v2=window.sessionStorage.getItem(key);if(v2)return v2;}catch(e){}
+  try{
+    var parts=document.cookie?document.cookie.split(";"):[];
+    for(var i=0;i<parts.length;i++){var kv=parts[i].trim().split("=");
+      if(kv[0]===key)return decodeURIComponent(kv.slice(1).join("="));}
+  }catch(e){}
+  return null;
+}
+function storageSet(key,value){
+  try{window.localStorage.setItem(key,value);}catch(e){}
+  try{window.sessionStorage.setItem(key,value);}catch(e){}
+  try{document.cookie=key+"="+encodeURIComponent(value)+"; max-age=5184000; path=/; SameSite=Lax";}catch(e){}
+}
+function loadState(){
+  try{
+    var raw=storageGet(STORAGE_KEY);
+    if(!raw)return {};
+    var parsed=JSON.parse(raw),out={};
+    if(parsed&&typeof parsed==="object"){
+      for(var i=0;i<POSTS.length;i++){var id=POSTS[i].id,v=parsed[id];
+        if(v&&(v.status==="approved"||v.status==="rejected"||v.comment))
+          out[id]={status:(v.status==="approved"||v.status==="rejected")?v.status:undefined,
+                   comment:typeof v.comment==="string"?v.comment:""};}
+    }
+    return out;
+  }catch(e){return {};}
+}
+function saveState(){
+  storageSet(STORAGE_KEY,JSON.stringify(state));
+}
+var state=loadState(); /* respostas salvas neste aparelho: {id:{status,comment}} */
+var warnedPending=false;
+/* Caixa de entrada das aprovações: Google Forms "Aprovações de conteúdo — Yzzi".
+   entry IDs extraídos do HTML público do formulário (FB_PUBLIC_LOAD_DATA):
+   Cliente=96895446, Semana=1044182381, Respostas=421196075. */
+var FORM_URL="https://docs.google.com/forms/d/e/1FAIpQLSc1Q8Xy-pKXlrS2yGa2IzxXPDJFHOwJBP0_uohQ4jUfzctF9A/formResponse";
+var SENT_KEY="aprovacao-clinica-fise-2026-12-21-enviado-v1";
+function loadSent(){
+  try{
+    var raw=storageGet(SENT_KEY);
+    if(!raw)return null;
+    var p=JSON.parse(raw);
+    if(p&&typeof p.text==="string")return {text:p.text,at:p.at||null};
+    return null;
+  }catch(e){return null;}
+}
+function saveSent(text){
+  sentState={text:text,at:new Date().toISOString()};
+  storageSet(SENT_KEY,JSON.stringify(sentState));
+}
+var sentState=loadSent(); /* último envio confirmado neste aparelho */
+var sending=false;
+
+function esc(s){return String(s||"").replace(/[&<>"']/g,function(c){
+  return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function postById(id){for(var i=0;i<POSTS.length;i++)if(POSTS[i].id===id)return POSTS[i];return null;}
+
+var modal=document.getElementById("modal"),mbox=document.getElementById("modal-box");
+function closeModal(){modal.classList.remove("open");mbox.innerHTML="";}
+modal.addEventListener("click",function(e){if(e.target===modal)closeModal();});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeModal();});
+function openImage(src,alt){
+  mbox.innerHTML='<button class="close" type="button" aria-label="Fechar" onclick="closeModal()">&times;</button>'+
+    '<img class="full" src="'+src+'" alt="'+esc(alt)+'">';
+  modal.classList.add("open");modal.scrollTop=0;
+}
+
+function carouselHTML(p,uid){
+  var multi=p.images.length>1;
+  var h='<div class="carousel-wrap"><div class="carousel" id="car-'+uid+'" onscroll="carScroll(\''+uid+'\')">';
+  for(var i=0;i<p.images.length;i++)
+    h+='<img src="'+p.images[i]+'" alt="'+esc(p.title)+' — imagem '+(i+1)+' de '+p.images.length+'"'+(i>0?' loading="lazy"':'')+'>';
+  h+='</div>';
+  if(multi){
+    h+='<button class="car-btn prev" type="button" aria-label="Imagem anterior" onclick="carMove(\''+uid+'\',-1)">&#8249;</button>'+
+       '<button class="car-btn next" type="button" aria-label="Próxima imagem" onclick="carMove(\''+uid+'\',1)">&#8250;</button>'+
+       '<span class="car-count" id="cnt-'+uid+'">1/'+p.images.length+'</span>';
+  }
+  h+='</div>';
+  if(multi){
+    h+='<div class="dots" id="dots-'+uid+'">';
+    for(var j=0;j<p.images.length;j++)h+='<span'+(j===0?' class="on"':'')+'></span>';
+    h+='</div><div class="hint">Deslize para ver os '+p.images.length+' slides do carrossel</div>';
+  }
+  return h;
+}
+function carIndex(el){return Math.round(el.scrollLeft/el.clientWidth);}
+function carScroll(uid){
+  var el=document.getElementById("car-"+uid);if(!el)return;
+  var idx=Math.max(0,Math.min(el.children.length-1,carIndex(el)));
+  var cnt=document.getElementById("cnt-"+uid);
+  if(cnt)cnt.textContent=(idx+1)+"/"+el.children.length;
+  var dots=document.getElementById("dots-"+uid);
+  if(dots)for(var i=0;i<dots.children.length;i++)dots.children[i].className=i===idx?"on":"";
+}
+function carMove(uid,dir){
+  var el=document.getElementById("car-"+uid);if(!el)return;
+  var idx=Math.max(0,Math.min(el.children.length-1,carIndex(el)+dir));
+  el.scrollTo({left:idx*el.clientWidth,behavior:"smooth"});
+}
+
+function storiesHTML(p){
+  if(!p.stories)return "";
+  return '<div class="stories"><button type="button" aria-label="Ampliar stories de '+p.short+'" '+
+    'onclick="openImage(\''+p.stories+'\',\'Stories de '+p.short+'\')">'+
+    '<img src="'+p.stories+'" alt="Stories do dia '+p.short+'" loading="lazy"></button>'+
+    '<div><b>Stories do dia</b><p>Este stories acompanha o post de '+p.short+
+    ' e faz parte da mesma publicação. Toque na imagem para ampliar.</p></div></div>';
+}
+var saveStatusByPost={}; /* id -> "saving" | "saved" | "error" */
+var pendingSaveIds={};
+var autoSaveTimer=null;
+var lastAutoSentText=null;
+function saveStatusText(id){
+  var v=saveStatusByPost[id];
+  if(v==="saving")return "Salvando…";
+  if(v==="saved")return "Salvo ✓";
+  if(v==="error")return "Não foi possível salvar agora — toque no botão verde abaixo.";
+  return "";
+}
+function paintSaveStatus(id){
+  var els=document.querySelectorAll('[data-save-for="'+id+'"]');
+  for(var i=0;i<els.length;i++){
+    els[i].textContent=saveStatusText(id);
+    els[i].className="save-status"+(saveStatusByPost[id]==="saved"?" saved":saveStatusByPost[id]==="error"?" error":"");
+  }
+}
+function postToForm(text){
+  var body=new URLSearchParams();
+  body.append("entry.96895446","Clinica Fise");
+  body.append("entry.1044182381","2026-12-21");
+  body.append("entry.421196075",text);
+  body.append("fvv","1");
+  body.append("pageHistory","0");
+  return fetch(FORM_URL,{method:"POST",mode:"no-cors",
+    headers:{"Content-Type":"application/x-www-form-urlencoded"},
+    body:body.toString()});
+}
+function queueAutoSave(id){
+  pendingSaveIds[id]=true;
+  saveStatusByPost[id]="saving";
+  paintSaveStatus(id);
+  if(autoSaveTimer)clearTimeout(autoSaveTimer);
+  autoSaveTimer=setTimeout(function(){
+    var ids=Object.keys(pendingSaveIds);pendingSaveIds={};
+    var text=whatsappMessage();
+    if(text===lastAutoSentText){
+      for(var i=0;i<ids.length;i++){saveStatusByPost[ids[i]]="saved";paintSaveStatus(ids[i]);}
+      return;
+    }
+    postToForm(text).then(function(){
+      lastAutoSentText=text;
+      for(var i=0;i<ids.length;i++){saveStatusByPost[ids[i]]="saved";paintSaveStatus(ids[i]);}
+    }).catch(function(){
+      for(var i=0;i<ids.length;i++){saveStatusByPost[ids[i]]="error";paintSaveStatus(ids[i]);}
+    });
+  },1000);
+}
+function actionsHTML(p){
+  var st=state[p.id]||{};
+  return '<div class="actions">'+
+    '<button type="button" class="approve'+(st.status==="approved"?" selected":"")+'" onclick="setStatus('+p.id+',\'approved\')">&#10003; Aprovar</button>'+
+    '<button type="button" class="reject'+(st.status==="rejected"?" selected":"")+'" onclick="setStatus('+p.id+',\'rejected\')">&#10005; Reprovar</button></div>'+
+    '<div class="comment'+(st.status==="rejected"?" show":"")+'">'+
+    '<label for="c-'+p.id+'">O que você quer mudar? <span style="color:var(--muted);font-weight:500">(opcional)</span></label>'+
+    '<textarea id="c-'+p.id+'" placeholder="Conte o que deve ser ajustado ou substituído..." oninput="setComment('+p.id+',this.value)">'+esc(st.comment||"")+'</textarea></div>'+
+    '<div class="answered'+(st.status?" show "+st.status:"")+'">'+
+    (st.status==="approved"?"Você aprovou este post.":st.status==="rejected"?"Você reprovou este post.":"")+'</div>'+
+    '<div class="save-status'+(saveStatusByPost[p.id]==="saved"?" saved":saveStatusByPost[p.id]==="error"?" error":"")+
+    '" data-save-for="'+p.id+'" role="status">'+saveStatusText(p.id)+'</div>';
+}
+function cardHeadHTML(p){
+  var st=state[p.id]||{};
+  var seal=st.status?'<span class="seal '+st.status+'">'+(st.status==="approved"?"&#10003; Aprovado":"&#10005; Reprovado")+'</span>':"";
+  return '<div class="card-head"><span class="chip">'+p.typeLabel+'</span>'+seal+'<h2>'+esc(p.title)+
+    '</h2><div class="date">'+p.dateLabel+'</div></div>';
+}
+function renderFeed(){
+  var h="";
+  for(var i=0;i<POSTS.length;i++){var p=POSTS[i];
+    h+='<article class="card" id="post-'+p.id+'">'+cardHeadHTML(p)+carouselHTML(p,"f"+p.id)+
+       actionsHTML(p)+storiesHTML(p)+'</article>';
+  }
+  document.getElementById("feed").innerHTML=h;
+}
+function renderGrid(){
+  var h="";
+  for(var i=0;i<POSTS.length;i++){var p=POSTS[i],st=state[p.id]||{};
+    h+='<button type="button" class="tile" onclick="openPost('+p.id+')" aria-label="Abrir '+esc(p.title)+' para aprovar">'+
+      '<img src="'+p.images[0]+'" alt="'+esc(p.title)+'"><span class="kind">'+p.typeLabel+'</span>'+
+      (st.status?'<span class="status '+st.status+'">'+(st.status==="approved"?"&#10003;":"&#10005;")+'</span>':"")+
+      '<span class="badge new">'+p.short+' · aprovar</span></button>';
+  }
+  document.getElementById("grid-new").innerHTML=h;
+  var g="";
+  for(var j=0;j<PUBLISHED.length;j++){var q=PUBLISHED[j];
+    g+='<button type="button" class="tile" onclick="openPublished('+j+')" aria-label="Post já publicado em '+q.dateLabel+'">'+
+      '<img src="'+q.image+'" alt="Post já publicado em '+q.dateLabel+'" loading="lazy">'+
+      (q.type!=="imagem"?'<span class="kind">'+q.type.toUpperCase()+'</span>':"")+
+      '<span class="badge">Já publicado</span></button>';
+  }
+  document.getElementById("grid-pub").innerHTML=g;
+}
+function answeredCount(){
+  var n=0;for(var i=0;i<POSTS.length;i++)if(state[POSTS[i].id]&&state[POSTS[i].id].status)n++;
+  return n;
+}
+function whatsappMessage(){
+  var lines=["Olá, Yzzi! Já analisei as postagens da Clinica Fise da semana de 21/12/2026. Seguem minhas respostas:",""];
+  for(var i=0;i<POSTS.length;i++){var p=POSTS[i],st=state[p.id]||{};
+    if(st.status==="approved")lines.push("✅ "+p.short+" — "+p.title+": APROVADO");
+    else if(st.status==="rejected"){
+      var c=(st.comment||"").trim();
+      lines.push("❌ "+p.short+" — "+p.title+": REPROVADO"+(c?" — comentário: "+c:""));
+    }else lines.push("⏳ "+p.short+" — "+p.title+": SEM RESPOSTA");
+  }
+  return lines.join("\n");
+}
+function setSendStatus(text,kind){
+  var el=document.getElementById("send-status");
+  el.textContent=text||"";
+  el.className=text?"show "+(kind||"info"):"";
+}
+function renderSendState(){
+  var btn=document.getElementById("send"),label=document.getElementById("send-label");
+  if(!btn||!label)return;
+  btn.disabled=sending;
+  label.textContent=sending?"Enviando…":"Enviar respostas pelo WhatsApp";
+}
+function submitResponses(done){
+  if(sending)return;
+  var text=whatsappMessage();
+  sending=true;renderSendState();setSendStatus("Enviando suas respostas para a Yzzi…","info");
+  postToForm(text)
+  .then(function(){
+    sending=false;saveSent(text);lastAutoSentText=text;
+    for(var i=0;i<POSTS.length;i++)if(state[POSTS[i].id]&&state[POSTS[i].id].status){
+      saveStatusByPost[POSTS[i].id]="saved";paintSaveStatus(POSTS[i].id);}
+    renderCounter();
+    setSendStatus("Respostas enviadas ✓ Obrigado! A Yzzi já recebeu suas respostas.","ok");
+    if(done)done();
+  })
+  .catch(function(){
+    sending=false;renderSendState();
+    setSendStatus("Não foi possível salvar agora, mas suas respostas vão na mensagem do WhatsApp.","err");
+    if(done)done();
+  });
+}
+function renderCounter(){
+  var done=answeredCount(),el=document.getElementById("counter");
+  var warn=warnedPending&&done<POSTS.length;
+  el.className=warn?"warn":"";
+  el.textContent=warn
+    ? "Ainda faltam "+(POSTS.length-done)+" post(s) sem resposta. Toque em enviar de novo para mandar assim mesmo."
+    : done+" de "+POSTS.length+" posts respondidos";
+  renderSendState();
+}
+function render(){renderFeed();renderGrid();renderCounter();}
+function setStatus(id,status){
+  state[id]=state[id]||{};state[id].status=status;saveState();warnedPending=false;render();
+  if(modal.classList.contains("open"))openPost(id,true);
+  queueAutoSave(id);
+}
+function setComment(id,value){
+  state[id]=state[id]||{};state[id].comment=value;saveState();
+  renderSendState();
+  queueAutoSave(id);
+}
+function openPost(id,keep){
+  var p=postById(id);if(!p)return;
+  mbox.innerHTML='<button class="close" type="button" aria-label="Fechar" onclick="closeModal()">&times;</button>'+
+    cardHeadHTML(p)+carouselHTML(p,"m"+p.id)+actionsHTML(p)+storiesHTML(p);
+  modal.classList.add("open");if(!keep)modal.scrollTop=0;
+}
+function openPublished(i){
+  var p=PUBLISHED[i];
+  mbox.innerHTML='<button class="close" type="button" aria-label="Fechar" onclick="closeModal()">&times;</button>'+
+    '<div class="card-head"><span class="chip">JÁ PUBLICADO</span><h2>Post de '+p.dateLabel+
+    '</h2><div class="date">@clinica.fise</div></div>'+
+    '<img class="full" src="'+p.image+'" alt="Post já publicado em '+p.dateLabel+'">'+
+    '<a class="pub-link" href="'+p.permalink+'" target="_blank" rel="noopener">Ver no Instagram</a>';
+  modal.classList.add("open");modal.scrollTop=0;
+}
+var tabFeed=document.getElementById("tab-feed"),tabGrid=document.getElementById("tab-grid");
+function show(view){
+  document.getElementById("view-feed").classList.toggle("hidden",view!=="feed");
+  document.getElementById("view-grid").classList.toggle("hidden",view!=="grid");
+  tabFeed.classList.toggle("active",view==="feed");
+  tabGrid.classList.toggle("active",view==="grid");
+  tabFeed.setAttribute("aria-selected",view==="feed"?"true":"false");
+  tabGrid.setAttribute("aria-selected",view==="grid"?"true":"false");
+}
+tabFeed.onclick=function(){show("feed");};
+tabGrid.onclick=function(){show("grid");};
+function openWhatsApp(){
+  var text=encodeURIComponent(whatsappMessage());
+  var fallback="https://wa.me/5522988095898?text="+text;
+  var timer=setTimeout(function(){
+    if(!document.hidden)window.location.assign(fallback);
+  },1200);
+  function cancel(){clearTimeout(timer);}
+  document.addEventListener("visibilitychange",function onVis(){
+    if(document.hidden){cancel();document.removeEventListener("visibilitychange",onVis);}
+  });
+  window.addEventListener("pagehide",cancel);
+  window.location.assign("whatsapp://send?phone=5522988095898&text="+text);
+}
+document.getElementById("send").addEventListener("click",function(){
+  if(sending)return;
+  if(answeredCount()<POSTS.length&&!warnedPending){
+    warnedPending=true;renderCounter();return;
+  }
+  submitResponses(openWhatsApp);
+});
+render();
+</script>
+</body>
+</html>
